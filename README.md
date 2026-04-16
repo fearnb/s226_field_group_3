@@ -1,0 +1,1 @@
+data is expected to go in a folder called data, as a file called 'group_3.csv (see line 33 in script.py)
